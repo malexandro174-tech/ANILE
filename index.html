@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANILE | Элина</title>
+  <meta name="description" content="ANILE - творческое отражение Элины: актрисы, голоса и автора историй.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header" aria-label="Главная навигация">
+    <nav class="main-nav" aria-label="Разделы сайта">
+      <a href="#about">Обо мне</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#voice">Озвучивание</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section" id="hero" aria-label="Первая сцена ANILE">
+      <div class="scene-atmosphere" aria-hidden="true">
+        <span class="light-beam light-beam-one"></span>
+        <span class="light-beam light-beam-two"></span>
+        <span class="mist mist-one"></span>
+        <span class="mist mist-two"></span>
+      </div>
+
+      <div class="anile-stage" aria-label="ANILE">
+        <span class="anile-letter letter-a" data-letter="A" style="--i: 0">A</span>
+        <span class="anile-letter letter-n" data-letter="N" style="--i: 1">N</span>
+        <span class="anile-letter letter-i" data-letter="I" style="--i: 2">I</span>
+        <span class="anile-letter letter-l" data-letter="L" style="--i: 3">L</span>
+        <span class="anile-letter letter-e" data-letter="E" style="--i: 4">E</span>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">Жизнь как игра</p>
+        <h1 class="hero-name">Элина</h1>
+        <p class="hand-note">Это только начало</p>
+        <div class="hero-info-block">
+          <p class="hero-subtitle">
+            <span>Актриса.</span>
+            <span>Озвучивание.</span>
+            <span>Творчество.</span>
+          </p>
+          <p class="hero-text">Творческий мир,<br>где эмоции становятся историями.</p>
+          <div class="hero-actions" aria-label="Быстрые переходы">
+            <a class="editorial-link" href="#portfolio">Портфолио<span aria-hidden="true"></span></a>
+            <a class="editorial-link" href="#voice">Озвучка<span aria-hidden="true"></span></a>
+            <a class="editorial-link" href="#contacts">Контакты<span aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="portrait-presence" aria-label="Место для будущего портрета">
+        <div class="portrait-silhouette">
+          <img src="assets/images/portraits/hero.png" alt="Портрет Элины">
+        </div>
+      </aside>
+    </section>
+
+    <section class="content-section" id="about">
+      <div class="section-inner reveal">
+        <h2>Обо мне</h2>
+        <p>Моё пространство для творчества, ролей, голоса и историй. Здесь собраны направления, в которых я развиваюсь, пробую новое и создаю свой путь в актёрской профессии.</p>
+      </div>
+    </section>
+
+    <section class="content-section" id="portfolio">
+      <div class="section-inner reveal">
+        <h2>Портфолио</h2>
+        <p>Работы, проекты, роли, визуальные материалы и творческие фрагменты, которые отражают мой опыт, стиль и движение вперёд.</p>
+        <div class="content-grid" data-content-list="portfolio" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="content-section" id="voice">
+      <div class="section-inner reveal">
+        <h2>Озвучивание</h2>
+        <p>Работы с голосом: озвучка, дубляж, начитка, персонажи и аудиофрагменты. Здесь голос становится частью истории.</p>
+        <div class="content-grid" data-content-list="voice" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="content-section" id="backstage">
+      <div class="section-inner reveal">
+        <h2>Закулисье</h2>
+        <p>Репетиции, съёмки, короткие истории, творческая атмосфера и живые моменты процесса — от серьёзной подготовки до лёгких смешных сторис.</p>
+        <div class="content-grid" data-content-list="backstage" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="content-section" id="achievements">
+      <div class="section-inner reveal">
+        <h2>Достижения</h2>
+        <p>Мои этапы, дипломы, выступления, курсы, фестивали и важные отметки творческого пути.</p>
+        <div class="content-grid" data-content-list="achievements" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="content-section contacts-section" id="contacts">
+      <div class="section-inner reveal">
+        <h2>Контакты</h2>
+        <p>Раздел для связи, заявок на сотрудничество и ссылок на актуальные площадки.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

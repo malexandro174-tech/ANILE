@@ -1,0 +1,9 @@
+{
+  "name": "anile",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "scan": "node scripts/scan-content.js",
+    "dev": "python -m http.server 8000"
+  }
+}

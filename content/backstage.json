@@ -1,0 +1,24 @@
+[
+  {
+    "id": "backstage-001",
+    "title": "Закулисный момент",
+    "description": "Краткое описание материала из процесса.",
+    "type": "image",
+    "category": "process",
+    "media": "assets/content/backstage/example.jpg",
+    "thumbnail": "assets/content/backstage/example.jpg",
+    "date": "2026-06-27",
+    "is_active": true
+  },
+  {
+    "id": "backstage-002",
+    "title": "Съёмочный фрагмент",
+    "description": "Небольшая заметка о творческой атмосфере и подготовке.",
+    "type": "video",
+    "category": "shooting",
+    "media": "assets/content/backstage/shooting.mp4",
+    "thumbnail": "assets/content/backstage/shooting.jpg",
+    "date": "2026-06-27",
+    "is_active": true
+  }
+]

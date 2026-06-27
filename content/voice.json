@@ -1,0 +1,24 @@
+[
+  {
+    "id": "voice-001",
+    "title": "Название аудиоматериала",
+    "description": "Краткое описание голосовой работы.",
+    "type": "audio",
+    "category": "dubbing",
+    "media": "assets/content/voice/example.mp3",
+    "thumbnail": "assets/content/voice/example.jpg",
+    "date": "2026-06-27",
+    "is_active": true
+  },
+  {
+    "id": "voice-002",
+    "title": "Демо голоса",
+    "description": "Фрагмент для демонстрации тембра, подачи и настроения.",
+    "type": "audio",
+    "category": "demo",
+    "media": "assets/content/voice/demo.mp3",
+    "thumbnail": "assets/content/voice/demo.jpg",
+    "date": "2026-06-27",
+    "is_active": true
+  }
+]

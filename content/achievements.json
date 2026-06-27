@@ -1,0 +1,24 @@
+[
+  {
+    "id": "achievements-001",
+    "title": "Название достижения",
+    "description": "Краткое описание этапа, диплома или события.",
+    "type": "image",
+    "category": "diploma",
+    "media": "assets/content/achievements/example.jpg",
+    "thumbnail": "assets/content/achievements/example.jpg",
+    "date": "2026-06-27",
+    "is_active": true
+  },
+  {
+    "id": "achievements-002",
+    "title": "Творческий этап",
+    "description": "Описание важной отметки в развитии и обучении.",
+    "type": "document",
+    "category": "course",
+    "media": "assets/content/achievements/course.pdf",
+    "thumbnail": "assets/content/achievements/course.jpg",
+    "date": "2026-06-27",
+    "is_active": true
+  }
+]

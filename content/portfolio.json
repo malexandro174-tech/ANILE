@@ -1,0 +1,24 @@
+[
+  {
+    "id": "portfolio-001",
+    "title": "Название материала",
+    "description": "Краткое описание материала",
+    "type": "video",
+    "category": "reels",
+    "media": "assets/content/portfolio/example.mp4",
+    "thumbnail": "assets/content/portfolio/example.jpg",
+    "date": "2026-06-27",
+    "is_active": true
+  },
+  {
+    "id": "portfolio-002",
+    "title": "Творческий фрагмент",
+    "description": "Короткое описание будущей работы в портфолио.",
+    "type": "video",
+    "category": "performance",
+    "media": "assets/content/portfolio/performance.mp4",
+    "thumbnail": "assets/content/portfolio/performance.jpg",
+    "date": "2026-06-27",
+    "is_active": true
+  }
+]
